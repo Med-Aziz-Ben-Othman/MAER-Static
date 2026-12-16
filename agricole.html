@@ -52,10 +52,10 @@
 
       <nav id="navbar" class="navbar order-last order-lg-0" aria-label="Navigation principale">
         <ul>
-          <li><a class="nav-link scrollto" href="index.html">Accueil</a></li>
-          <li><a class="nav-link scrollto" href="index.html#about">Présentation</a></li>
-          <li><a class="nav-link scrollto active" href="index.html#services">Nos Services</a></li>
-          <li><a class="nav-link scrollto" href="index.html#partenaires">Nos Partenaires</a></li>
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="index.html#about">Présentation</a></li>
+          <li><a class="nav-link active" href="index.html#services">Nos Services</a></li>
+          <li><a class="nav-link" href="index.html#partenaires">Nos Partenaires</a></li>
           <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
         </ul>
         <button type="button" class="bi bi-list mobile-nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navbar"></button>
@@ -68,13 +68,15 @@
     </div>
   </header><!-- End Header -->
 
-  <section id="hero-agricole" class="hero d-flex flex-column justify-content-center align-items-center">
+  <section id="hero-agricole" class="hero hero-page hero-soft">
     <div class="container text-center">
       <h1>Agricole</h1>
       <div class="hero-sub">
         <h2 class="text-uppercase">Bénéficiez d’une solution autonome pour vous fournir de l’eau, sans ou avec
           raccordement STEG, et à moindre coût.</h2>
-        <a href="#contact" class="btn-get-started scrollto">Demander un devis</a>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-maer scrollto">Demander un devis</a>
+        </div>
       </div>
     </div>
   </section><!-- End Hero -->
@@ -87,14 +89,16 @@
         <div class="section-title">
           <h2>POMPAGE</h2>
         </div>
-        <div class="row">
-          <div class="col-lg-6 about-media hide-on-mobile">
-            <img src="assets/img/pompage3.jpg" class="img-fluid" alt="Système de pompage solaire" width="730" height="430" loading="lazy">
-            <img src="assets/img/pompage2.jpg" class="img-fluid" alt="Panneaux photovoltaïques pour l’irrigation agricole" width="800" height="600" loading="lazy">
-          </div>
 
-          <div class="col-lg-6 pt-4 pt-lg-0">
-            <p>
+        <!-- Introduction + pourquoi -->
+        <div class="row feature-row">
+          <div class="col-lg-6 order-lg-2">
+            <div class="media-frame">
+              <img src="assets/img/pompage3.jpg" alt="Système de pompage solaire alimentant un bassin" width="730" height="430" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6 order-lg-1 pe-lg-5">
+            <p class="intro-text">
               <strong>Le pompage</strong> d’eau est l’une des utilisations les plus simples et les
               plus appropriées du photovoltaïque. De l’irrigation jusqu’à
               la réserve d’eau à usage domestique, le système de pompage photovoltaïque
@@ -102,7 +106,6 @@
               de stocker l’eau pour l’utiliser après le coucher du soleil, éliminant le besoin de batteries et
               réduisant le coût global du système.
             </p>
-
             <div class="info-card">
               <i class="bx bx-water"></i>
               <h3>Pourquoi envisager une installation à l’énergie solaire pour l’irrigation de votre ferme ?</h3>
@@ -114,10 +117,17 @@
                 <li>Les coûts croissants du propane, de l’essence et du carburant.</li>
               </ul>
             </div>
-            <div class="show-on-mobile mt-4">
-              <img src="assets/img/pompage2.jpg" class="img-fluid" alt="Panneaux photovoltaïques pour l’irrigation agricole" width="800" height="600" loading="lazy">
-            </div>
+          </div>
+        </div>
 
+        <!-- Subvention APIA -->
+        <div class="row feature-row">
+          <div class="col-lg-6">
+            <div class="media-frame">
+              <img src="assets/img/pompage2.jpg" alt="Panneau photovoltaïque alimentant une pompe d’irrigation dans un champ" width="800" height="600" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6 ps-lg-5">
             <div class="info-card">
               <i class="bx bx-receipt"></i>
               <h3>Subvention de l’APIA</h3>
@@ -130,9 +140,6 @@
                 <li>Plafond : 500&nbsp;000&nbsp;TND.</li>
                 <li>La prime est payée par l’APIA/CRDA à l’agriculteur.</li>
               </ul>
-            </div>
-            <div class="show-on-mobile mt-4">
-              <img src="assets/img/pompage3.jpg" class="img-fluid" alt="Système de pompage solaire" width="730" height="430" loading="lazy">
             </div>
           </div>
         </div>
@@ -152,27 +159,33 @@
           <h2>Contact</h2>
         </div>
 
-        <div class="row mt-5 justify-content-center">
-          <div class="col-lg-10">
-            <div class="info-wrap">
-              <div class="row">
-                <div class="col-lg-4 info">
-                  <i class="bi bi-geo-alt"></i>
-                  <h3>Localisation :</h3>
-                  <p>Bouargoub<br>Nabeul</p>
-                </div>
+        <div class="row info-grid justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3>Localisation :</h3>
+                <p>Bouargoub<br>Nabeul</p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-envelope"></i>
-                  <h3>Email :</h3>
-                  <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3>Email :</h3>
+                <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-phone"></i>
-                  <h3>Téléphone :</h3>
-                  <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-phone"></i>
+              <div>
+                <h3>Téléphone :</h3>
+                <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
               </div>
             </div>
           </div>
@@ -185,13 +198,11 @@
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
-    <div class="container d-md-flex py-4">
-      <div class="me-md-auto text-center text-md-start">
-        <div class="copyright">
-          &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
-        </div>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 py-4">
+      <div class="copyright text-center text-md-start">
+        &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
       </div>
-      <div class="social-links text-center text-md-end pt-3 pt-md-0">
+      <div class="social-links">
         <a href="https://www.facebook.com/profile.php?id=61555915464023&amp;locale=fr_FR" class="facebook" target="_blank" rel="noopener" aria-label="M.A.E.R sur Facebook"><i class="bx bxl-facebook"></i></a>
       </div>
     </div>

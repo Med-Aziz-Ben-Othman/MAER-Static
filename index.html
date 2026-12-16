@@ -29,12 +29,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&text=%D8%A7%D9%84%D8%B4%D9%85%D8%B3%20%D8%A8%D9%84%D8%A7%D8%B4%E2%80%A6%20%D8%A7%D9%84%D9%81%D9%84%D9%88%D8%B3%20%D8%B9%D9%84%D8%A7%D8%B4&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
@@ -91,14 +91,19 @@
   </header><!-- End Header -->
 
   <!-- ======= Hero Section ======= -->
-  <section id="hero" class="hero d-flex flex-column justify-content-center align-items-center">
+  <section id="hero" class="hero hero-soft">
     <div class="container text-center">
       <h1>M.A.E.R</h1>
       <div class="hero-sub">
         <h2>Pour les énergies renouvelables</h2>
-        <a href="#about" class="btn-get-started scrollto">Présentation</a>
+        <p class="hero-slogan" lang="ar" dir="rtl">الشمس بلاش… الفلوس علاش</p>
+        <div class="hero-actions">
+          <a href="#about" class="btn-maer scrollto">Présentation</a>
+          <a href="#contact" class="btn-maer btn-maer-outline scrollto">Contact</a>
+        </div>
       </div>
     </div>
+    <a href="#about" class="scroll-cue scrollto" aria-label="Défiler vers la présentation"><i class="bi bi-chevron-down"></i></a>
   </section><!-- End Hero -->
 
   <main id="main">
@@ -109,12 +114,15 @@
         <div class="section-title">
           <h2>Présentation</h2>
         </div>
-        <div class="row">
-          <div class="col-lg-6 about-media hide-on-mobile">
-            <img src="assets/img/About-us.jpg" class="img-fluid" alt="Installation de panneaux photovoltaïques" width="1200" height="800" loading="lazy">
+
+        <div class="row about-row align-items-center gy-4">
+          <div class="col-lg-5">
+            <div class="media-frame" style="--focus: 70% center;">
+              <img src="assets/img/About-us.jpg" srcset="assets/img/About-us-800.jpg 800w, assets/img/About-us.jpg 1200w" sizes="(max-width: 991px) 100vw, 40vw" alt="Installation de panneaux photovoltaïques" width="1200" height="800">
+            </div>
           </div>
 
-          <div class="col-lg-6 pt-4 pt-lg-0 about-text">
+          <div class="col-lg-7 ps-lg-5 lead-text">
             <p>
               <strong>M.A.E.R</strong> (M.A pour les énergies renouvelables) est une entreprise 100% tunisienne spécialisée dans le secteur des énergies renouvelables
               (photovoltaïque). Nous sommes là pour vous aider à tout moment et nous serons heureux de
@@ -127,30 +135,38 @@
             <ul>
               <li><i class="bx bx-check-double"></i> Les installations photovoltaïques s’articulent autour de deux lignes principales :</li>
             </ul>
+          </div>
+        </div>
 
-            <div class="row icon-boxes">
-              <div class="col-md-6">
-                <i class="bx bx-receipt"></i>
-                <h4>Les sites raccordés au réseau</h4>
-                <p>Un système photovoltaïque raccordé au réseau est un système de production d’énergie électrique
-                  interconnecté à un réseau public de distribution d’électricité (en Tunisie, la STEG).</p>
-                <p>Les principaux éléments d’une installation photovoltaïque sont les modules (générateurs du courant
-                  continu) et l’onduleur (convertisseur du courant DC/AC).</p>
-              </div>
-              <div class="col-md-6 mt-4 mt-md-0">
-                <i class="bx bx-cube-alt"></i>
-                <h4>Les sites isolés</h4>
-                <p>
-                  Un système photovoltaïque pour site isolé est un générateur électrique autonome. Les sites isolés
-                  sont des habitations ou des applications non reliées au réseau électrique : le générateur
-                  photovoltaïque apporte l’énergie nécessaire à l’alimentation des besoins électriques. Dans ce cas, les
-                  batteries sont nécessaires.
-                </p>
-              </div>
+        <div class="row icon-boxes about-row gy-4">
+          <div class="col-md-6">
+            <div class="icon-box">
+              <i class="bx bx-receipt"></i>
+              <h4>Les sites raccordés au réseau</h4>
+              <p>Un système photovoltaïque raccordé au réseau est un système de production d’énergie électrique
+                interconnecté à un réseau public de distribution d’électricité (en Tunisie, la STEG).</p>
+              <p>Les principaux éléments d’une installation photovoltaïque sont les modules (générateurs du courant
+                continu) et l’onduleur (convertisseur du courant DC/AC).</p>
             </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-box">
+              <i class="bx bx-cube-alt"></i>
+              <h4>Les sites isolés</h4>
+              <p>
+                Un système photovoltaïque pour site isolé est un générateur électrique autonome. Les sites isolés
+                sont des habitations ou des applications non reliées au réseau électrique : le générateur
+                photovoltaïque apporte l’énergie nécessaire à l’alimentation des besoins électriques. Dans ce cas, les
+                batteries sont nécessaires.
+              </p>
+            </div>
+          </div>
+        </div>
 
-            <div class="show-on-mobile">
-              <img src="assets/img/about-us2.jpg" class="img-fluid" alt="Cellule photovoltaïque tenue face au soleil" width="1024" height="538" loading="lazy">
+        <div class="row justify-content-center about-row mt-5">
+          <div class="col-lg-8">
+            <div class="media-frame media-wide">
+              <img src="assets/img/about-us2.jpg" srcset="assets/img/about-us2-800.jpg 800w, assets/img/about-us2.jpg 1024w" sizes="(max-width: 991px) 100vw, 66vw" alt="Cellule photovoltaïque tenue face au soleil" width="1024" height="538" loading="lazy">
             </div>
           </div>
         </div>
@@ -158,7 +174,7 @@
     </section><!-- End About Section -->
 
     <!-- ======= Nos Services Section ======= -->
-    <section id="services" class="testimonials section-bg">
+    <section id="services" class="services section-bg">
       <div class="container">
 
         <div class="section-title">
@@ -166,66 +182,50 @@
           <p>Nous vous offrons, en fonction de votre intérêt, l’un des trois types d’installations photovoltaïques :</p>
         </div>
 
-        <div class="testimonials-slider swiper">
-          <div class="swiper-wrapper">
+        <div class="services-track">
+          <a href="residentiel.html" class="service-card">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Les rayons solaires gratuits sont convertis à l’aide d’une installation photovoltaïque en
+              courant électrique pour satisfaire vos besoins et compenser votre consommation.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-1.jpg" class="service-img" alt="" width="90" height="90" loading="lazy">
+            <h3>Résidentiel</h3>
+            <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
+          </a>
 
-            <div class="swiper-slide">
-              <a href="residentiel.html" class="service-link">
-                <div class="testimonial-item">
-                  <p>
-                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                    Les rayons solaires gratuits sont convertis à l’aide d’une installation photovoltaïque en
-                    courant électrique pour satisfaire vos besoins et compenser votre consommation.
-                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                  </p>
-                  <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="" width="90" height="90">
-                  <h3>Résidentiel</h3>
-                  <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
-                </div>
-              </a>
-            </div><!-- End service item -->
+          <a href="agricole.html" class="service-card">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Bénéficiez d’une solution autonome pour vous fournir de l’eau, sans ou avec raccordement
+              STEG, et à moindre coût.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-2.jpg" class="service-img" alt="" width="90" height="90" loading="lazy">
+            <h3>Agricole</h3>
+            <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
+          </a>
 
-            <div class="swiper-slide">
-              <a href="agricole.html" class="service-link">
-                <div class="testimonial-item">
-                  <p>
-                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                    Bénéficiez d’une solution autonome pour vous fournir de l’eau, sans ou avec raccordement
-                    STEG, et à moindre coût.
-                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                  </p>
-                  <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="" width="90" height="90">
-                  <h3>Agricole</h3>
-                  <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
-                </div>
-              </a>
-            </div><!-- End service item -->
-
-            <div class="swiper-slide">
-              <a href="commertial.html" class="service-link">
-                <div class="testimonial-item">
-                  <p>
-                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                    L’énergie solaire est une solution intelligente pour les différentes entreprises (hôtels, restaurants,
-                    magasins de vente au détail…).
-                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                  </p>
-                  <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="" width="90" height="90">
-                  <h3>Commercial</h3>
-                  <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
-                </div>
-              </a>
-            </div><!-- End service item -->
-
-          </div>
-          <div class="swiper-pagination"></div>
+          <a href="commertial.html" class="service-card">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              L’énergie solaire est une solution intelligente pour les différentes entreprises (hôtels, restaurants,
+              magasins de vente au détail…).
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-3.jpg" class="service-img" alt="" width="90" height="90" loading="lazy">
+            <h3>Commercial</h3>
+            <span class="more">En savoir plus <i class="bi bi-arrow-right-short"></i></span>
+          </a>
         </div>
+        <div class="services-dots"></div>
 
       </div>
     </section><!-- End Nos Services Section -->
 
     <!-- ======= Nos Partenaires Section ======= -->
-    <section id="partenaires" class="team">
+    <section id="partenaires" class="partners">
       <div class="container">
 
         <div class="section-title">
@@ -234,8 +234,8 @@
 
         <div class="row justify-content-center">
           <div class="col-lg-4 col-md-6">
-            <div class="member">
-              <a class="member-logo" href="https://www.steg.com.tn/fr/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <div class="partner">
+              <a class="partner-logo" href="https://www.steg.com.tn/fr/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                 <img src="assets/img/team/team-1.jpg" alt="" width="177" height="159" loading="lazy">
               </a>
               <h3><a href="https://www.steg.com.tn/fr/index.html" target="_blank" rel="noopener">Société Tunisienne de l’Électricité et du Gaz (STEG)</a></h3>
@@ -243,8 +243,8 @@
           </div>
 
           <div class="col-lg-4 col-md-6">
-            <div class="member">
-              <a class="member-logo" href="https://www.anme.tn/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <div class="partner">
+              <a class="partner-logo" href="https://www.anme.tn/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                 <img src="assets/img/team/team-2.jpg" alt="" width="219" height="138" loading="lazy">
               </a>
               <h3><a href="https://www.anme.tn/" target="_blank" rel="noopener">Agence Nationale pour la Maîtrise de l’Énergie (ANME)</a></h3>
@@ -263,27 +263,33 @@
           <h2>Contact</h2>
         </div>
 
-        <div class="row mt-5 justify-content-center">
-          <div class="col-lg-10">
-            <div class="info-wrap">
-              <div class="row">
-                <div class="col-lg-4 info">
-                  <i class="bi bi-geo-alt"></i>
-                  <h3>Localisation :</h3>
-                  <p>Bouargoub<br>Nabeul</p>
-                </div>
+        <div class="row info-grid justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3>Localisation :</h3>
+                <p>Bouargoub<br>Nabeul</p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-envelope"></i>
-                  <h3>Email :</h3>
-                  <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3>Email :</h3>
+                <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-phone"></i>
-                  <h3>Téléphone :</h3>
-                  <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-phone"></i>
+              <div>
+                <h3>Téléphone :</h3>
+                <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
               </div>
             </div>
           </div>
@@ -296,22 +302,17 @@
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
-    <div class="container d-md-flex py-4">
-      <div class="me-md-auto text-center text-md-start">
-        <div class="copyright">
-          &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
-        </div>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 py-4">
+      <div class="copyright text-center text-md-start">
+        &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
       </div>
-      <div class="social-links text-center text-md-end pt-3 pt-md-0">
+      <div class="social-links">
         <a href="https://www.facebook.com/profile.php?id=61555915464023&amp;locale=fr_FR" class="facebook" target="_blank" rel="noopener" aria-label="M.A.E.R sur Facebook"><i class="bx bxl-facebook"></i></a>
       </div>
     </div>
   </footer><!-- End Footer -->
 
   <a href="#hero" class="back-to-top scrollto d-flex align-items-center justify-content-center" aria-label="Retour en haut"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

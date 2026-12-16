@@ -52,10 +52,10 @@
 
       <nav id="navbar" class="navbar order-last order-lg-0" aria-label="Navigation principale">
         <ul>
-          <li><a class="nav-link scrollto" href="index.html">Accueil</a></li>
-          <li><a class="nav-link scrollto" href="index.html#about">Présentation</a></li>
-          <li><a class="nav-link scrollto active" href="index.html#services">Nos Services</a></li>
-          <li><a class="nav-link scrollto" href="index.html#partenaires">Nos Partenaires</a></li>
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="index.html#about">Présentation</a></li>
+          <li><a class="nav-link active" href="index.html#services">Nos Services</a></li>
+          <li><a class="nav-link" href="index.html#partenaires">Nos Partenaires</a></li>
           <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
         </ul>
         <button type="button" class="bi bi-list mobile-nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navbar"></button>
@@ -68,13 +68,15 @@
     </div>
   </header><!-- End Header -->
 
-  <section id="hero-comm" class="hero d-flex flex-column justify-content-center align-items-center">
+  <section id="hero-comm" class="hero hero-page">
     <div class="container text-center">
       <h1>Commercial</h1>
       <div class="hero-sub">
         <h2 class="text-uppercase">L’énergie solaire est une solution intelligente pour les différentes
           entreprises (hôtels, restaurants, magasins de vente au détail…)</h2>
-        <a href="#contact" class="btn-get-started scrollto">Demander un devis</a>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-maer scrollto">Demander un devis</a>
+        </div>
       </div>
     </div>
   </section><!-- End Hero -->
@@ -87,11 +89,14 @@
         <div class="section-title">
           <h2>Commercial</h2>
         </div>
-        <div class="row">
-          <div class="col-lg-6 about-media">
-            <img src="assets/img/commertial.jpg" class="img-fluid" alt="Installation photovoltaïque sur un bâtiment commercial" width="896" height="598" loading="lazy">
+
+        <div class="row feature-row">
+          <div class="col-lg-6">
+            <div class="media-frame" style="--focus: 65% center;">
+              <img src="assets/img/commertial.jpg" srcset="assets/img/commertial-800.jpg 800w, assets/img/commertial.jpg 896w" sizes="(max-width: 991px) 100vw, 50vw" alt="Installation photovoltaïque sur la toiture d’un bâtiment industriel" width="896" height="598" loading="lazy">
+            </div>
           </div>
-          <div class="col-lg-6 pt-4 pt-lg-0 about-text">
+          <div class="col-lg-6 ps-lg-5">
             <div class="info-card">
               <i class="bx bx-store"></i>
               <h3>Avantages</h3>
@@ -119,27 +124,33 @@
           <h2>Contact</h2>
         </div>
 
-        <div class="row mt-5 justify-content-center">
-          <div class="col-lg-10">
-            <div class="info-wrap">
-              <div class="row">
-                <div class="col-lg-4 info">
-                  <i class="bi bi-geo-alt"></i>
-                  <h3>Localisation :</h3>
-                  <p>Bouargoub<br>Nabeul</p>
-                </div>
+        <div class="row info-grid justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3>Localisation :</h3>
+                <p>Bouargoub<br>Nabeul</p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-envelope"></i>
-                  <h3>Email :</h3>
-                  <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3>Email :</h3>
+                <p><a href="mailto:ma.energie.renouvelable@gmail.com">ma.energie.renouvelable@<wbr>gmail.com</a></p>
+              </div>
+            </div>
+          </div>
 
-                <div class="col-lg-4 info mt-4 mt-lg-0">
-                  <i class="bi bi-phone"></i>
-                  <h3>Téléphone :</h3>
-                  <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info">
+              <i class="bi bi-phone"></i>
+              <div>
+                <h3>Téléphone :</h3>
+                <p>Bureau : <a href="tel:+21672205255">(+216) 72 205 255</a><br>Mobile : <a href="tel:+21650705941">(+216) 50 705 941</a></p>
               </div>
             </div>
           </div>
@@ -152,13 +163,11 @@
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
-    <div class="container d-md-flex py-4">
-      <div class="me-md-auto text-center text-md-start">
-        <div class="copyright">
-          &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
-        </div>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 py-4">
+      <div class="copyright text-center text-md-start">
+        &copy; <span class="current-year">2026</span> <strong>M.A.E.R</strong>. Tous droits réservés.
       </div>
-      <div class="social-links text-center text-md-end pt-3 pt-md-0">
+      <div class="social-links">
         <a href="https://www.facebook.com/profile.php?id=61555915464023&amp;locale=fr_FR" class="facebook" target="_blank" rel="noopener" aria-label="M.A.E.R sur Facebook"><i class="bx bxl-facebook"></i></a>
       </div>
     </div>
