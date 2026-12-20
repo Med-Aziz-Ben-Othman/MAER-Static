@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Devis Gratuit - MAER</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/MAER-logo.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body style="font-family:Arial, Helvetica, sans-serif;">
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center">
+
+      <div class="logo me-auto">
+        <a href="index.html#about"><img src="assets/img/MAER-logo.png" alt="" style="border-radius: 0px; box-shadow: 0 0 0;"></a>
+      </div>
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto" href="index.html#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="index.html#about">Présentation</a></li>
+          <li><a class="nav-link scrollto" href="index.html#testimonials">Nos Services</a></li>
+          <li><a class="nav-link scrollto" href="index.html#team">Nos Partenaires</a></li>
+          <li><a class="nav-link scrollto" href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav><!-- .navbar -->
+
+      <div class="header-social-links d-flex align-items-center">
+        <a href="https://www.facebook.com/profile.php?id=61555915464023&locale=fr_FR" class="facebook"><i class="bi bi-facebook"></i></a>
+      </div>
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Devis Form Section ======= -->
+  <section id="devis-form" class="contact section-bg" style="padding-top: 120px;">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Demandez Votre Devis Gratuit</h2>
+        <p>Remplissez le formulaire ci-dessous et nous vous contacterons dans les plus brefs délais avec une estimation personnalisée pour votre projet d'énergie solaire.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          
+          <!-- Form Success/Error Messages -->
+          <div class="form-messages">
+            <div class="alert alert-success" id="success-message" style="display: none;">
+              <i class="bi bi-check-circle"></i> Merci! Votre demande a été envoyée avec succès. Nous vous contacterons bientôt.
+            </div>
+            <div class="alert alert-danger" id="error-message" style="display: none;">
+              <i class="bi bi-exclamation-triangle"></i> Une erreur s'est produite. Veuillez réessayer.
+            </div>
+            <div class="alert alert-warning" id="validation-message" style="display: none;">
+              <i class="bi bi-exclamation-triangle"></i> <span id="validation-text"></span>
+            </div>
+          </div>
+
+          <!-- Devis Form -->
+          <form id="devis-form-element" class="php-email-form" method="POST" novalidate>
+            
+            <!-- Personal Information -->
+            <div class="form-group">
+              <label for="nom" class="form-label">Nom Complet <span class="text-danger">*</span></label>
+              <input type="text" name="nom" class="form-control" id="nom" placeholder="Entrez votre nom complet" required>
+              <div class="invalid-feedback">Le nom est obligatoire.</div>
+            </div>
+
+            <div class="form-group mt-3">
+              <label for="reference_steg" class="form-label">Référence STEG <span class="text-danger">*</span></label>
+              <input type="text" name="reference_steg" class="form-control" id="reference_steg" placeholder="9 chiffres" maxlength="9" pattern="[0-9]{9}" required>
+              <small class="form-text text-muted">Votre référence STEG doit contenir exactement 9 chiffres</small>
+              <div class="invalid-feedback">La référence STEG doit contenir exactement 9 chiffres.</div>
+            </div>
+
+            <div class="row mt-3">
+              <div class="col-md-6 form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" name="email" id="email" placeholder="votre.email@exemple.com">
+                <small class="form-text text-muted">Optionnel</small>
+                <div class="invalid-feedback">Veuillez entrer une adresse email valide.</div>
+              </div>
+              <div class="col-md-6 form-group mt-3 mt-md-0">
+                <label for="telephone" class="form-label">Téléphone <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control" name="telephone" id="telephone" placeholder="8 chiffres" maxlength="8" pattern="[0-9]{8}" required>
+                <small class="form-text text-muted">8 chiffres</small>
+                <div class="invalid-feedback">Le numéro de téléphone doit contenir exactement 8 chiffres.</div>
+              </div>
+            </div>
+
+            <div class="form-group mt-3">
+              <label for="ville" class="form-label">Ville <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" name="ville" id="ville" placeholder="Votre ville" required>
+              <div class="invalid-feedback">La ville est obligatoire.</div>
+            </div>
+
+            <!-- Divider -->
+            <div class="form-divider mt-4 mb-4">
+              <h5 style="color: #3498db; font-weight: 600;">Informations Supplémentaires</h5>
+            </div>
+
+            <!-- Additional Questions -->
+            <div class="form-group mt-3">
+              <label for="questions_additionnelles" class="form-label">Questions ou Commentaires Additionnels</label>
+              <textarea class="form-control" name="questions_additionnelles" id="questions_additionnelles" rows="5" placeholder="Avez-vous des questions spécifiques concernant votre projet d'installation photovoltaïque? Partagez-nous tous les détails qui pourraient nous aider à mieux comprendre vos besoins..."></textarea>
+              <small class="form-text text-muted">Décrivez votre projet, vos besoins, ou posez vos questions (optionnel)</small>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="loading" id="loading-spinner" style="display: none;">
+              <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Envoi en cours...</span>
+              </div>
+              <p class="mt-2">Envoi en cours...</p>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center mt-4">
+              <button type="submit" class="btn-submit-devis">
+                <i class="bi bi-send"></i> Envoyer ma Demande de Devis
+              </button>
+            </div>
+
+            <p class="text-center mt-3" style="font-size: 13px; color: #777;">
+              <i class="bi bi-shield-check"></i> Vos informations sont sécurisées et ne seront jamais partagées.
+            </p>
+
+            <p class="text-center mt-2" style="font-size: 12px; color: #999;">
+              <span class="text-danger">*</span> Champs obligatoires
+            </p>
+
+          </form>
+          <!-- End Devis Form -->
+
+        </div>
+      </div>
+
+    </div>
+  </section><!-- End Devis Form Section -->
+
+  <!-- ======= Why Choose Us Section ======= -->
+  <section class="why-choose" style="padding: 60px 0; background: #fff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Pourquoi Choisir M.A.E.R?</h2>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-4 col-md-6">
+          <div class="icon-box text-center" style="padding: 30px; margin-bottom: 30px;">
+            <i class="bi bi-speedometer2" style="font-size: 48px; color: #3498db; margin-bottom: 15px;"></i>
+            <h4 style="font-weight: 600; margin-bottom: 10px;">Réponse Rapide</h4>
+            <p style="font-size: 14px; color: #777;">Nous vous répondons sous 24h avec un devis détaillé</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="icon-box text-center" style="padding: 30px; margin-bottom: 30px;">
+            <i class="bi bi-award" style="font-size: 48px; color: #3498db; margin-bottom: 15px;"></i>
+            <h4 style="font-weight: 600; margin-bottom: 10px;">Expertise Tunisienne</h4>
+            <p style="font-size: 14px; color: #777;">100% tunisien avec une expertise locale reconnue</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="icon-box text-center" style="padding: 30px; margin-bottom: 30px;">
+            <i class="bi bi-cash-coin" style="font-size: 48px; color: #3498db; margin-bottom: 15px;"></i>
+            <h4 style="font-weight: 600; margin-bottom: 10px;">Devis Gratuit</h4>
+            <p style="font-size: 14px; color: #777;">Sans engagement et totalement gratuit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+      </div>
+    </div>
+
+    <div class="container d-md-flex py-4">
+      <div class="me-md-auto text-center text-md-start">
+        <div class="copyright">
+          &copy; Copyright <strong><span>M.A.E.R</span></strong>. All Rights Reserved
+        </div>
+      </div>
+      <div class="social-links text-center text-md-right pt-3 pt-md-0">
+        <a href="https://www.facebook.com/profile.php?id=61555915464023&locale=fr_FR" class="facebook"><i class="bx bxl-facebook"></i></a>
+      </div>
+    </div>
+  </footer><!-- End Footer -->
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Form Submission Script -->
+  <script src="assets/js/devis-form.js"></script>
+
+</body>
+
+</html>
