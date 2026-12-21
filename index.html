@@ -230,37 +230,47 @@
         <div class="quote" id="devis">
           <h3>Demander un devis gratuit</h3>
           <p>Réponse rapide. Les champs marqués * sont obligatoires.</p>
-          <form class="form" id="devis-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-            <!-- Web3Forms access key: get it free at https://web3forms.com with the company email, then paste it here. -->
-            <input type="hidden" name="access_key" value="VOTRE_CLE_WEB3FORMS">
-            <input type="hidden" name="subject" value="Nouvelle demande de devis – site maerenergy.com">
-            <input type="hidden" name="from_name" value="Site maerenergy.com">
-            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <form class="form" id="devis-form" action="https://script.google.com/macros/s/AKfycby3E0SKcWUI9UjqMo80YTwc5DzJiDh4Z1HYHStsfqr-SwLJwqDVCQIwoxGKxegSEgrJ/exec" method="POST" novalidate>
+            <!-- Sent by the Google Apps Script in google-apps-script/devis.gs to the company Gmail. -->
+            <input type="hidden" name="projet" value="">
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-            <div class="form-row">
-              <div class="field"><label for="f-nom">Nom et prénom *</label><input id="f-nom" name="nom" type="text" autocomplete="name" required></div>
-              <div class="field"><label for="f-tel">Téléphone *</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="ex. 50 123 456" required></div>
+            <div class="field">
+              <label for="f-nom">Nom complet *</label>
+              <input id="f-nom" name="nom" type="text" autocomplete="name" placeholder="Entrez votre nom complet" required aria-describedby="e-nom">
+              <p class="field-error" id="e-nom">Le nom est obligatoire.</p>
+            </div>
+            <div class="field">
+              <label for="f-steg">Référence STEG *</label>
+              <input id="f-steg" name="reference_steg" type="text" inputmode="numeric" maxlength="9" pattern="[0-9]{9}" placeholder="9 chiffres" required aria-describedby="h-steg e-steg">
+              <p class="field-hint" id="h-steg">Elle figure sur votre facture STEG : exactement 9 chiffres.</p>
+              <p class="field-error" id="e-steg">La référence STEG doit contenir exactement 9 chiffres.</p>
             </div>
             <div class="form-row">
-              <div class="field"><label for="f-email">Email <span class="opt">(facultatif)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
-              <div class="field"><label for="f-ville">Ville / gouvernorat <span class="opt">(facultatif)</span></label><input id="f-ville" name="ville" type="text" autocomplete="address-level2"></div>
-            </div>
-            <div class="form-row">
-              <div class="field"><label for="f-projet">Type de projet *</label>
-                <select id="f-projet" name="projet" required>
-                  <option value="residentiel">Résidentiel (maison)</option>
-                  <option value="agricole">Agricole / pompage solaire</option>
-                  <option value="commercial">Commercial (entreprise)</option>
-                  <option value="autre">Autre / je ne sais pas</option>
-                </select>
+              <div class="field">
+                <label for="f-email">Email <span class="opt">(facultatif)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="votre.email@exemple.com" aria-describedby="e-email">
+                <p class="field-error" id="e-email">Veuillez entrer une adresse email valide.</p>
               </div>
-              <div class="field"><label for="f-facture">Facture STEG moyenne <span class="opt">(facultatif)</span></label><input id="f-facture" name="facture" type="text" placeholder="ex. 150 DT / 2 mois"></div>
+              <div class="field">
+                <label for="f-tel">Téléphone *</label>
+                <input id="f-tel" name="telephone" type="tel" inputmode="numeric" maxlength="8" pattern="[0-9]{8}" autocomplete="tel-national" placeholder="8 chiffres" required aria-describedby="e-tel">
+                <p class="field-error" id="e-tel">Le numéro de téléphone doit contenir exactement 8 chiffres.</p>
+              </div>
             </div>
-            <div class="field"><label for="f-message">Votre projet <span class="opt">(facultatif)</span></label><textarea id="f-message" name="message" rows="4" placeholder="Surface du toit, besoin en eau, questions…"></textarea></div>
+            <div class="field">
+              <label for="f-ville">Ville *</label>
+              <input id="f-ville" name="ville" type="text" autocomplete="address-level2" placeholder="Votre ville" required aria-describedby="e-ville">
+              <p class="field-error" id="e-ville">La ville est obligatoire.</p>
+            </div>
+            <div class="field">
+              <label for="f-questions">Questions ou commentaires <span class="opt">(facultatif)</span></label>
+              <textarea id="f-questions" name="questions_additionnelles" rows="5" placeholder="Décrivez votre projet d’installation photovoltaïque, vos besoins, ou posez vos questions…"></textarea>
+            </div>
 
-            <button class="btn btn-navy" type="submit">Envoyer ma demande</button>
+            <button class="btn btn-navy" type="submit">Envoyer ma demande de devis</button>
             <div class="form-status" id="devis-status" role="status" aria-live="polite" tabindex="-1"></div>
-            <p class="form-note">Vos coordonnées servent uniquement à vous recontacter au sujet de votre projet.</p>
+            <p class="form-note">Vos informations sont sécurisées et ne seront jamais partagées. Elles servent uniquement à vous recontacter au sujet de votre projet.</p>
           </form>
         </div>
       </div>

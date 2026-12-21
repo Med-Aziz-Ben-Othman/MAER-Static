@@ -260,6 +260,10 @@ a.card:hover { color: var(--ink); border-color: var(--blue); box-shadow: 0 10px 
 .field textarea { min-height: 110px; resize: vertical; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(23, 112, 156, .2); }
 .field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: var(--danger); }
+.field input[aria-invalid="false"]:not(:placeholder-shown) { border-color: #3f8f2a; }
+.field-hint { font-size: .82rem; color: var(--muted); }
+.field-error { display: none; font-size: .85rem; font-weight: 600; color: var(--danger); }
+.field input[aria-invalid="true"] ~ .field-error { display: block; }
 .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 .form .btn { width: 100%; }
 .form .btn[disabled] { opacity: .7; cursor: wait; }
